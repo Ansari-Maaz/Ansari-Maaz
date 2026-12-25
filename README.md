@@ -2,7 +2,7 @@
 
 I'm a **Data Engineering Intern at [MfAPIs](https://mfapis.in/)** in Mumbai, India. I build Python ETL pipelines for global mutual fund data, plus the APIs and dashboards that make it easy to use.
 
-**[Portfolio](https://maazcodes.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/maazansari1710/)** · **[X](https://x.com/https_Maaz)** · **[Email](mailto:maazansari1710@gmail.com)**
+**[Portfolio](https://maaz.is-a.dev/)** · **[LinkedIn](https://www.linkedin.com/in/maazansari1710/)** · **[X](https://x.com/https_Maaz)** · **[Email](mailto:maazansari1710@gmail.com)**
 
 ## Featured project: FundFlow
 
